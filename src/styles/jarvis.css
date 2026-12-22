@@ -987,7 +987,48 @@ main {
   color: var(--text-muted);
 }
 
+/* TRON: Ares Atomic Materialization Animation */
+.ares-atom-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 55;
+}
+
+.section.ares-materialize .panel,
+.section.ares-materialize .edu-stat,
+.section.ares-materialize .skill-pill {
+  animation: aresAssemble 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: var(--ares-delay, 0ms);
+}
+
+@keyframes aresAssemble {
+  0% {
+    opacity: 0;
+    transform: translateY(18px) scale(0.88);
+    filter: blur(6px);
+    box-shadow: 0 0 28px rgba(255, 30, 45, 0.65);
+    border-color: var(--cyan);
+  }
+  55% {
+    opacity: 0.88;
+    transform: translateY(-2px) scale(1.015);
+    filter: blur(1px);
+    box-shadow: 0 0 20px rgba(255, 123, 0, 0.45);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .hud-scanline, .boot-ring, .status-dot { animation: none; }
+  .section.ares-materialize .panel,
+  .section.ares-materialize .edu-stat,
+  .section.ares-materialize .skill-pill { animation: none; }
 }
