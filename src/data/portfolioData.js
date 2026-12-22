@@ -6,6 +6,7 @@ export const PORTFOLIO_DATA = {
     unitId: "JM-01",
     systemMessage: "Welcome back, Engineer.",
     heroLabel: "JARVIS SYSTEM ONLINE",
+    availabilityBadge: "OPEN TO WORK · READY TO RELOCATE",
     bootText: "INITIALIZING JARVIS INTERFACE...",
   },
   navItems: [
@@ -195,6 +196,7 @@ export const PORTFOLIO_DATA = {
   contact: {
     email: "jaimukesh205@gmail.com",
     location: "Tamil Nadu, India",
+    availability: "Open to Work · Ready to Relocate",
     linkedinUrl: "https://www.linkedin.com/in/jai-mukesh-r-c-95b6752a9/",
     githubUrl: "https://github.com/jaimukesh205-web",
   },
