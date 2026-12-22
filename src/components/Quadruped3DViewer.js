@@ -75,43 +75,43 @@ export function Quadruped3DViewer() {
     controlsRef.current = controls;
 
     // Lighting
-    scene.add(new THREE.AmbientLight(0xffd6d9, 0.75));
-    const keyLight = new THREE.DirectionalLight(0xff1e2d, 1.45);
+    scene.add(new THREE.AmbientLight(0xbbeeff, 0.75));
+    const keyLight = new THREE.DirectionalLight(0x00e5ff, 1.35);
     keyLight.position.set(4, 6, 4);
     scene.add(keyLight);
 
-    const rimLight = new THREE.DirectionalLight(0xff7b00, 0.9);
+    const rimLight = new THREE.DirectionalLight(0xffab00, 0.85);
     rimLight.position.set(-4, 3, -3);
     scene.add(rimLight);
 
     // Floor Grid
-    const grid = new THREE.GridHelper(8, 24, 0xff1e2d, 0x2b1016);
-    grid.material.opacity = 0.5;
+    const grid = new THREE.GridHelper(8, 24, 0x00e5ff, 0x15273b);
+    grid.material.opacity = 0.45;
     grid.material.transparent = true;
     scene.add(grid);
 
     // Materials
     const chassisMat = new THREE.MeshStandardMaterial({
-      color: 0x161218,
-      metalness: 0.7,
-      roughness: 0.3,
+      color: 0x192334,
+      metalness: 0.65,
+      roughness: 0.32,
     });
     const trimMat = new THREE.MeshStandardMaterial({
-      color: 0xff1e2d,
-      emissive: 0x800010,
-      emissiveIntensity: 0.75,
+      color: 0x00e5ff,
+      emissive: 0x006680,
+      emissiveIntensity: 0.6,
       metalness: 0.4,
       roughness: 0.25,
     });
     const amberMat = new THREE.MeshStandardMaterial({
-      color: 0xff7b00,
-      emissive: 0x662e00,
-      emissiveIntensity: 0.55,
+      color: 0xffab00,
+      emissive: 0x664000,
+      emissiveIntensity: 0.5,
       metalness: 0.5,
       roughness: 0.3,
     });
     const darkMetalMat = new THREE.MeshStandardMaterial({
-      color: 0x261c22,
+      color: 0x2c3b52,
       metalness: 0.75,
       roughness: 0.35,
     });

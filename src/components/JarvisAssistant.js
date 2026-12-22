@@ -61,7 +61,7 @@ export function JarvisAssistant({ suggestions, bootDone, onNavigate }) {
           <div className="jarvis-panel-head">
             <span>
               <span className="status-dot" style=${{ marginRight: "6px" }} aria-hidden="true"></span>
-              ARES // PORTFOLIO GUIDE
+              JARVIS // PORTFOLIO GUIDE
             </span>
             <button
               type="button"
@@ -122,7 +122,7 @@ export function JarvisAssistant({ suggestions, bootDone, onNavigate }) {
         onClick=${() => setOpen((prev) => !prev)}
       >
         <span className="status-dot" aria-hidden="true"></span>
-        ${open ? "HIDE ASSISTANT" : "ARES ASSISTANT"}
+        ${open ? "HIDE ASSISTANT" : "JARVIS ASSISTANT"}
       </button>
     </aside>
   `;
