@@ -1,14 +1,14 @@
 import { html, React } from "../lib/react.js";
 import * as THREE from "https://esm.sh/three@0.160.0";
 
-const DURATION_SEC = 20;
+const DURATION_SEC = 10;
 
 const BOOT_PHASES = [
   { at: 0, text: "INITIALIZING ARES // JARVIS INTERFACE..." },
-  { at: 4, text: "LOADING 12-DOF QUADRUPED DIGITAL TWIN..." },
-  { at: 8, text: "CALIBRATING 5-STATION WAREHOUSE SIMULATION..." },
-  { at: 12, text: "SYNCING ARTICULATED ROBOTIC ARM KINEMATICS..." },
-  { at: 16, text: "PORTFOLIO SYSTEM ONLINE // WELCOME TO JAI MUKESH R.C" },
+  { at: 2, text: "LOADING 12-DOF QUADRUPED DIGITAL TWIN..." },
+  { at: 4, text: "CALIBRATING 5-STATION WAREHOUSE SIMULATION..." },
+  { at: 6, text: "SYNCING ARTICULATED ROBOTIC ARM KINEMATICS..." },
+  { at: 8, text: "PORTFOLIO SYSTEM ONLINE // WELCOME TO JAI MUKESH R.C" },
 ];
 
 export function BootSequence({ system, onComplete }) {
