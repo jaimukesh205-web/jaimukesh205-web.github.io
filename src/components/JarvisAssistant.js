@@ -27,7 +27,7 @@ const QUICK_ANSWERS = [
   },
 ];
 
-export function JarvisAssistant({ suggestions, bootDone }) {
+export function JarvisAssistant({ suggestions, bootDone, onNavigate }) {
   const [open, setOpen] = React.useState(false);
   const [activeReply, setActiveReply] = React.useState(
     "Welcome! You're viewing Jai Mukesh R.C's Robotics & AI Engineering portfolio. Select a topic or jump directly to any section below."
@@ -43,8 +43,13 @@ export function JarvisAssistant({ suggestions, bootDone }) {
   }, [bootDone]);
 
   const jumpTo = (target) => {
-    const el = document.querySelector(target);
-    if (el) el.scrollIntoView({ behavior: "smooth" });
+    const id = target.replace(/^#/, "");
+    if (onNavigate) {
+      onNavigate(id);
+    } else {
+      const el = document.querySelector(target);
+      if (el) el.scrollIntoView({ behavior: "smooth" });
+    }
     setOpen(false);
   };
 

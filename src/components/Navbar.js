@@ -1,10 +1,14 @@
 import { html, React } from "../lib/react.js";
 
-export function Navbar({ system, navItems, activeId }) {
+export function Navbar({ system, navItems, activeId, onNavigate }) {
   const [menuOpen, setMenuOpen] = React.useState(false);
 
-  const handleNavClick = () => {
+  const handleNavClick = (e, id) => {
     setMenuOpen(false);
+    if (onNavigate) {
+      e.preventDefault();
+      onNavigate(id);
+    }
   };
 
   return html`
@@ -28,6 +32,7 @@ export function Navbar({ system, navItems, activeId }) {
                 <a
                   href=${`#${item.id}`}
                   className=${activeId === item.id ? "active" : ""}
+                  onClick=${(e) => handleNavClick(e, item.id)}
                 >
                   ${item.num} ${item.label}
                 </a>
@@ -56,7 +61,7 @@ export function Navbar({ system, navItems, activeId }) {
                 key=${item.id}
                 href=${`#${item.id}`}
                 className=${activeId === item.id ? "active" : ""}
-                onClick=${handleNavClick}
+                onClick=${(e) => handleNavClick(e, item.id)}
               >
                 ${item.num} // ${item.label}
               </a>
