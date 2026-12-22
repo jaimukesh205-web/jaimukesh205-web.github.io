@@ -23,7 +23,7 @@ const QUICK_ANSWERS = [
     key: "contact",
     label: "Contact?",
     reply:
-      "Reach Jai at jaimukesh205@gmail.com or connect via LinkedIn and GitHub in the Contact section below.",
+      "Jai is Open to Work and Ready to Relocate! Reach him at jaimukesh205@gmail.com or connect via LinkedIn and GitHub in the Contact section below.",
   },
 ];
 

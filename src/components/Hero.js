@@ -23,6 +23,19 @@ export function Hero({ system, hero, contact }) {
               <span className="status-dot" aria-hidden="true"></span>
               ${system.heroLabel}
             </span>
+            ${system.availabilityBadge &&
+            html`
+              <span
+                className="status-pill"
+                style=${{
+                  background: "var(--amber-soft)",
+                  borderColor: "rgba(255, 123, 0, 0.4)",
+                  color: "var(--amber)",
+                }}
+              >
+                ${system.availabilityBadge}
+              </span>
+            `}
             <span className="sys-msg">// ${system.systemMessage}</span>
           </div>
 

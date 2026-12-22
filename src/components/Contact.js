@@ -53,9 +53,15 @@ export function Contact({ contact }) {
               ${contact.email}
             </a>
           </p>
-          <p style=${{ color: "var(--text-secondary)", margin: "0 0 20px" }}>
+          <p style=${{ color: "var(--text-secondary)", margin: "0 0 14px" }}>
             <strong style=${{ color: "var(--text-primary)" }}>Location:</strong> ${contact.location}
           </p>
+          ${contact.availability &&
+          html`
+            <p style=${{ color: "var(--amber)", margin: "0 0 20px", fontWeight: 600 }}>
+              <strong style=${{ color: "var(--text-primary)" }}>Availability:</strong> ${contact.availability}
+            </p>
+          `}
 
           <a href=${`mailto:${contact.email}`} className="btn btn-primary" style=${{ marginBottom: "18px" }}>
             Send Email Directly
