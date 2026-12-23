@@ -1,13 +1,13 @@
 export const PORTFOLIO_DATA = {
   system: {
-    brand: "JARVIS",
+    brand: "ARES",
     status: "ONLINE",
     systemTag: "PORTFOLIO SYSTEM / 2026",
     unitId: "JM-01",
-    systemMessage: "Welcome back, Engineer.",
-    heroLabel: "JARVIS SYSTEM ONLINE",
+    systemMessage: "Welcome back, Program.",
+    heroLabel: "ARES // GRID ONLINE",
     availabilityBadge: "OPEN TO WORK · READY TO RELOCATE",
-    bootText: "INITIALIZING JARVIS INTERFACE...",
+    bootText: "INITIALIZING ARES GRID INTERFACE...",
   },
   navItems: [
     { id: "home", num: "01", label: "HOME" },
