@@ -60,6 +60,24 @@ export function Hero({ system, hero, contact }) {
               Contact Me
             </a>
           </div>
+
+          ${hero.gratitudeNote &&
+          html`
+            <p
+              className="hero-gratitude"
+              style=${{
+                marginTop: "16px",
+                marginBottom: 0,
+                fontFamily: "var(--font-mono)",
+                fontSize: "0.84rem",
+                color: "var(--text-secondary)",
+                letterSpacing: "0.02em",
+              }}
+            >
+              <span style=${{ color: "var(--cyan)", marginRight: "8px" }}>//</span>
+              ${hero.gratitudeNote}
+            </p>
+          `}
         </div>
 
         <aside className="hud-frame" aria-label="Engineer identification frame">
