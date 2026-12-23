@@ -5,8 +5,8 @@ const DURATION_SEC = 10;
 
 const BOOT_PHASES = [
   { at: 0, text: "INITIALIZING ATOMIC MATRIX..." },
-  { at: 2.5, text: "ASSEMBLING JARVIS CORE..." },
-  { at: 5, text: "JARVIS SYSTEM IS INSTALLED" },
+  { at: 2.5, text: "ASSEMBLING ARES CORE..." },
+  { at: 5, text: "ARES GRID SYSTEM IS ONLINE" },
   { at: 7.5, text: "PORTFOLIO SYSTEM ONLINE // WELCOME, JAI MUKESH R.C" },
 ];
 
@@ -60,15 +60,15 @@ export function BootSequence({ system, onComplete }) {
     camera.position.set(0, 1.5, 6.0);
 
     scene.add(new THREE.AmbientLight(0xbbeeff, 0.65));
-    const redLight = new THREE.PointLight(0x00e5ff, 4, 20);
+    const redLight = new THREE.PointLight(0xff1e27, 4, 20);
     redLight.position.set(0, 2, 2);
     scene.add(redLight);
     const amberLight = new THREE.PointLight(0xffab00, 3, 20);
     amberLight.position.set(-3, -1, 2);
     scene.add(amberLight);
 
-    // JARVIS circuit grid
-    const grid = new THREE.GridHelper(36, 48, 0x00e5ff, 0x10253a);
+    // TRON: Ares circuit grid
+    const grid = new THREE.GridHelper(36, 48, 0xff1e27, 0x2a080d);
     grid.position.y = -1.7;
     scene.add(grid);
 
@@ -77,7 +77,7 @@ export function BootSequence({ system, onComplete }) {
     scene.add(coreGroup);
 
     const icoMat = new THREE.MeshBasicMaterial({
-      color: 0x00e5ff,
+      color: 0xff1e27,
       wireframe: true,
       transparent: true,
       opacity: 0.0,
@@ -97,21 +97,21 @@ export function BootSequence({ system, onComplete }) {
     const innerCore = new THREE.Mesh(new THREE.OctahedronGeometry(0.45, 0), innerMat);
     coreGroup.add(innerCore);
 
-    const ringMat1 = new THREE.MeshBasicMaterial({ color: 0x00e5ff, transparent: true, opacity: 0.0 });
+    const ringMat1 = new THREE.MeshBasicMaterial({ color: 0xff1e27, transparent: true, opacity: 0.0 });
     const ringMat2 = new THREE.MeshBasicMaterial({ color: 0xffab00, transparent: true, opacity: 0.0 });
     const ring1 = new THREE.Mesh(new THREE.TorusGeometry(1.45, 0.022, 12, 64), ringMat1);
     const ring2 = new THREE.Mesh(new THREE.TorusGeometry(1.82, 0.018, 12, 64), ringMat2);
     ring2.rotation.x = Math.PI / 3;
     coreGroup.add(ring1, ring2);
 
-    // 480 Small Atoms that start scattered and join together to form the JARVIS core
+    // 480 Small Atoms that start scattered and join together to form the ARES core
     const atomCount = 480;
     const startPos = new Float32Array(atomCount * 3);
     const targetPos = new Float32Array(atomCount * 3);
     const currentPos = new Float32Array(atomCount * 3);
     const colors = new Float32Array(atomCount * 3);
 
-    const cRed = new THREE.Color(0x00e5ff);
+    const cRed = new THREE.Color(0xff1e27);
     const cAmber = new THREE.Color(0xffab00);
 
     for (let i = 0; i < atomCount; i++) {

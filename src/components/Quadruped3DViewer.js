@@ -76,7 +76,7 @@ export function Quadruped3DViewer() {
 
     // Lighting
     scene.add(new THREE.AmbientLight(0xbbeeff, 0.75));
-    const keyLight = new THREE.DirectionalLight(0x00e5ff, 1.35);
+    const keyLight = new THREE.DirectionalLight(0xff1e27, 1.35);
     keyLight.position.set(4, 6, 4);
     scene.add(keyLight);
 
@@ -85,7 +85,7 @@ export function Quadruped3DViewer() {
     scene.add(rimLight);
 
     // Floor Grid
-    const grid = new THREE.GridHelper(8, 24, 0x00e5ff, 0x15273b);
+    const grid = new THREE.GridHelper(8, 24, 0xff1e27, 0x2a080d);
     grid.material.opacity = 0.45;
     grid.material.transparent = true;
     scene.add(grid);
@@ -97,7 +97,7 @@ export function Quadruped3DViewer() {
       roughness: 0.32,
     });
     const trimMat = new THREE.MeshStandardMaterial({
-      color: 0x00e5ff,
+      color: 0xff1e27,
       emissive: 0x006680,
       emissiveIntensity: 0.6,
       metalness: 0.4,

@@ -51,7 +51,7 @@ export function AresParticleOverlay({ trigger }) {
         dx: dest.x,
         dy: dest.y,
         size: 1.6 + Math.random() * 2.6,
-        color: i % 3 === 0 ? "#ffab00" : "#00e5ff",
+        color: i % 3 === 0 ? "#ff6b2b" : "#ff1e27",
         delay: (i % 10) * 0.025,
       };
     });
