@@ -137,8 +137,31 @@ export const PORTFOLIO_DATA = {
       ],
     },
     {
-      id: "robotic-arm-cad",
+      id: "warehouse-control-logic",
       number: "03",
+      title: "WAREHOUSE SIMULATION — CONTROL LOGIC & STATE MACHINE",
+      status: "Completed (SWYNEX Internship Task 2)",
+      isOngoing: false,
+      has3DViewer: false,
+      description:
+        "Designed a deterministic warehouse station state-machine controller and safe-stop validator in PowerShell for the SWYNEX Robotics & Automation Internship, building on Task 1's process constraints. Models 7 explicit states and 12 guarded transitions with immediate safe-stop latching across 5 stations.",
+      highlights: [
+        "Defined 7 states (INIT, IDLE, PROCESSING, QUEUED, COMPLETED, SAFE_STOP, SHUTDOWN) and 12 guarded transitions.",
+        "Enforced safe-stop latching on missing/invalid inputs (no silent imputation), cycle-time overruns (>15 min), queue overflows (>2), wait-time breaches (>10 min), and shift-window overruns (>75 min).",
+        "Simulated 24 practice jobs across 5 stations (82 state transitions, all stations reaching clean SHUTDOWN with 0 safe stops).",
+        "Automated validation suite passed 4/4 cases (T01 Normal, T02 Missing input, T03 Constraint violation, T04 Shift-window overrun).",
+      ],
+      repoUrl: "https://github.com/jaimukesh205-web/SWYNEX-Design-control-logic",
+      metrics: [
+        { label: "State Machine", value: "7 States / 12 Rules" },
+        { label: "Transitions Logged", value: "82 (0 Safe Stops)" },
+        { label: "Validation Suite", value: "4 / 4 PASS" },
+        { label: "Stations", value: "5 / 5 SHUTDOWN" },
+      ],
+    },
+    {
+      id: "robotic-arm-cad",
+      number: "04",
       title: "ARTICULATED ROBOTIC ARM (FUSION 360)",
       status: "CAD Design",
       isOngoing: true,
