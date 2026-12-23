@@ -22,6 +22,7 @@ export const PORTFOLIO_DATA = {
     role: "ROBOTICS & AI ENGINEER IN THE MAKING.",
     tagline: "Building Intelligent Machines. Exploring Robotics. Creating the Future.",
     subtext: "Exploring intelligent machines, autonomous systems and the future of robotics.",
+    gratitudeNote: "Thank you for your time — I truly appreciate you exploring my work.",
     // Replace null with "./assets/profile.jpg" once you add your real photograph
     profilePhotoUrl: "./assets/profile.png",
     profilePhotoAlt: "Jai Mukesh R.C — Robotics and Automation Engineering Student",
